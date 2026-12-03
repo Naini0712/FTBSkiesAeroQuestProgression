@@ -1,0 +1,51 @@
+{
+	id: "465d78fd-eb1d-46c6-b975-b34c8f350395"
+	type: "party"
+	owner: "d62ea837-27a1-4d05-ab99-e6b3d92cffa2"
+	ranks: {
+		d62ea837-27a1-4d05-ab99-e6b3d92cffa2: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "kohsann's Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFD3"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+		"ftbchunks:allow_explosions": 0b
+		"ftbchunks:allow_mob_griefing": 0b
+		"ftbchunks:allow_fake_players": 0b
+		"ftbchunks:allow_named_fake_players": [ ]
+		"ftbchunks:allow_fake_players_by_id": 1b
+		"ftbchunks:allow_pvp": 1b
+		"ftbchunks:block_edit_mode": "allies"
+		"ftbchunks:block_interact_mode": "allies"
+		"ftbchunks:entity_interact_mode": "allies"
+		"ftbchunks:nonliving_entity_attack_mode": "allies"
+		"ftbchunks:claim_visibility": "public"
+		"ftbchunks:location_mode": "allies"
+	}
+	message_history: [{ from: "00000000-0000-0000-0000-000000000000", date: 1792067495215L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"kohsann\"],\"color\":\"yellow\"}" }]
+	extra: {
+		ftbSkiesFlightQuests: {
+			43C96BD1A40CB249: {
+				totalDistance: 3807.757931819606d
+				samples: { }
+			}
+			5D7DEBA137E15821: {
+				totalDistance: 1000.6182212824111d
+				samples: {
+					d62ea837-27a1-4d05-ab99-e6b3d92cffa2: {
+						x: -3162.761962890625d
+						y: 86.38470458984375d
+						z: 194.5466766357422d
+						shipId: "9d3feea2-a1d3-4a84-b7bf-3258ee1d788a"
+						dimension: "minecraft:overworld"
+						sampleTime: 1792226341396L
+					}
+				}
+			}
+		}
+	}
+}

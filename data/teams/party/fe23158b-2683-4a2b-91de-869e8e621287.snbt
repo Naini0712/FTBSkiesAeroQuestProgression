@@ -1,0 +1,42 @@
+{
+	id: "fe23158b-2683-4a2b-91de-869e8e621287"
+	type: "party"
+	owner: "196f9bc2-2d77-40f0-a697-eba2da833ed6"
+	ranks: {
+		196f9bc2-2d77-40f0-a697-eba2da833ed6: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "shark_289's Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#7759FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+		"ftbchunks:allow_explosions": 0b
+		"ftbchunks:allow_mob_griefing": 0b
+		"ftbchunks:allow_fake_players": 0b
+		"ftbchunks:allow_named_fake_players": [ ]
+		"ftbchunks:allow_fake_players_by_id": 1b
+		"ftbchunks:allow_pvp": 1b
+		"ftbchunks:block_edit_mode": "allies"
+		"ftbchunks:block_interact_mode": "allies"
+		"ftbchunks:entity_interact_mode": "allies"
+		"ftbchunks:nonliving_entity_attack_mode": "allies"
+		"ftbchunks:claim_visibility": "public"
+		"ftbchunks:location_mode": "allies"
+	}
+	message_history: [{ from: "00000000-0000-0000-0000-000000000000", date: 1784972574654L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"shark_289\"],\"color\":\"yellow\"}" }]
+	extra: {
+		ftbSkiesFlightQuests: {
+			43C96BD1A40CB249: {
+				totalDistance: 42605.607320260286d
+				samples: { }
+			}
+			5D7DEBA137E15821: {
+				totalDistance: 303.9496900318289d
+				samples: { }
+			}
+		}
+	}
+}

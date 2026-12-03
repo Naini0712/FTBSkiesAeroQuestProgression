@@ -1,0 +1,47 @@
+{
+	id: "504a4b7e-8869-4d1b-8325-75d268509444"
+	type: "party"
+	owner: "cd2b8733-b0ab-49b1-a364-c835a04e6404"
+	ranks: {
+		54c92aa1-a470-4d90-a8e1-e91203141499: "member"
+		cd2b8733-b0ab-49b1-a364-c835a04e6404: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Rabi_Lilly's Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#C059FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+		"ftbchunks:allow_explosions": 0b
+		"ftbchunks:allow_mob_griefing": 0b
+		"ftbchunks:allow_fake_players": 0b
+		"ftbchunks:allow_named_fake_players": [ ]
+		"ftbchunks:allow_fake_players_by_id": 1b
+		"ftbchunks:allow_pvp": 0b
+		"ftbchunks:block_edit_mode": "allies"
+		"ftbchunks:block_interact_mode": "allies"
+		"ftbchunks:entity_interact_mode": "allies"
+		"ftbchunks:nonliving_entity_attack_mode": "allies"
+		"ftbchunks:claim_visibility": "public"
+		"ftbchunks:location_mode": "public"
+	}
+	message_history: [
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1784971060828L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"Rabi_Lilly\"],\"color\":\"yellow\"}" }
+		{ from: "cd2b8733-b0ab-49b1-a364-c835a04e6404", date: 1788193982303L, text: "{\"translate\":\"ftbteams.message.invited\",\"with\":[{\"text\":\"RabiLilly\",\"color\":\"yellow\"}],\"color\":\"green\"}" }
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1788193987914L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"RabiLilly\"],\"color\":\"green\"}" }
+	]
+	extra: {
+		ftbSkiesFlightQuests: {
+			43C96BD1A40CB249: {
+				totalDistance: 0.00910241515595818d
+				samples: { }
+			}
+			5D7DEBA137E15821: {
+				totalDistance: 0.00910241515595818d
+				samples: { }
+			}
+		}
+	}
+}

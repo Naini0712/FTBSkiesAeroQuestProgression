@@ -1,0 +1,42 @@
+{
+	id: "76a6986e-d893-49a2-92f2-a70ab6bb200a"
+	type: "party"
+	owner: "d430815e-7111-4c06-b76f-40338dd13f50"
+	ranks: {
+		d430815e-7111-4c06-b76f-40338dd13f50: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "MaxSantama's Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFC359"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+		"ftbchunks:allow_explosions": 0b
+		"ftbchunks:allow_mob_griefing": 0b
+		"ftbchunks:allow_fake_players": 0b
+		"ftbchunks:allow_named_fake_players": [ ]
+		"ftbchunks:allow_fake_players_by_id": 1b
+		"ftbchunks:allow_pvp": 1b
+		"ftbchunks:block_edit_mode": "allies"
+		"ftbchunks:block_interact_mode": "allies"
+		"ftbchunks:entity_interact_mode": "allies"
+		"ftbchunks:nonliving_entity_attack_mode": "allies"
+		"ftbchunks:claim_visibility": "public"
+		"ftbchunks:location_mode": "allies"
+	}
+	message_history: [{ from: "00000000-0000-0000-0000-000000000000", date: 1786369146170L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"MaxSantama\"],\"color\":\"yellow\"}" }]
+	extra: {
+		ftbSkiesFlightQuests: {
+			43C96BD1A40CB249: {
+				totalDistance: 1590.7278093016107d
+				samples: { }
+			}
+			5D7DEBA137E15821: {
+				totalDistance: 0.0d
+				samples: { }
+			}
+		}
+	}
+}

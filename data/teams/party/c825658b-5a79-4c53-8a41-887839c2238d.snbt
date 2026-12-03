@@ -1,0 +1,60 @@
+{
+	id: "c825658b-5a79-4c53-8a41-887839c2238d"
+	type: "party"
+	owner: "09d1dfdc-e89a-4e2c-b744-8f45563d0944"
+	ranks: {
+		09d1dfdc-e89a-4e2c-b744-8f45563d0944: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Monkychi's Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF598C"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+		"ftbchunks:allow_explosions": 0b
+		"ftbchunks:allow_mob_griefing": 0b
+		"ftbchunks:allow_fake_players": 0b
+		"ftbchunks:allow_named_fake_players": [ ]
+		"ftbchunks:allow_fake_players_by_id": 1b
+		"ftbchunks:allow_pvp": 1b
+		"ftbchunks:block_edit_mode": "allies"
+		"ftbchunks:block_interact_mode": "allies"
+		"ftbchunks:entity_interact_mode": "allies"
+		"ftbchunks:nonliving_entity_attack_mode": "allies"
+		"ftbchunks:claim_visibility": "public"
+		"ftbchunks:location_mode": "allies"
+	}
+	message_history: [{ from: "00000000-0000-0000-0000-000000000000", date: 1785801261878L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"Monkychi\"],\"color\":\"yellow\"}" }]
+	extra: {
+		ftbSkiesFlightQuests: {
+			43C96BD1A40CB249: {
+				totalDistance: 1000006.1916634813d
+				samples: {
+					09d1dfdc-e89a-4e2c-b744-8f45563d0944: {
+						x: 3037.68896484375d
+						y: -50.12009048461914d
+						z: -1489.85107421875d
+						shipId: "88552675-20ef-4d90-b92f-5566260fe25f"
+						dimension: "minecraft:overworld"
+						sampleTime: 1790662388112L
+					}
+				}
+			}
+			5D7DEBA137E15821: {
+				totalDistance: 1024.5154767433908d
+				samples: {
+					09d1dfdc-e89a-4e2c-b744-8f45563d0944: {
+						x: 3272.818359375d
+						y: -50.12361145019531d
+						z: -1571.740966796875d
+						shipId: "88552675-20ef-4d90-b92f-5566260fe25f"
+						dimension: "minecraft:overworld"
+						sampleTime: 1790660914217L
+					}
+				}
+			}
+		}
+	}
+}

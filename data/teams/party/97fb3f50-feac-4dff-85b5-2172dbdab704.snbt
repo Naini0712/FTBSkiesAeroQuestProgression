@@ -1,0 +1,56 @@
+{
+	id: "97fb3f50-feac-4dff-85b5-2172dbdab704"
+	type: "party"
+	owner: "56f1100a-1112-4217-b7b3-998ad1dbddd8"
+	ranks: {
+		88c25805-6280-416a-ad0c-dc69a5a13288: "member"
+		56f1100a-1112-4217-b7b3-998ad1dbddd8: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "cron_'s Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF59F6"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+		"ftbchunks:allow_explosions": 0b
+		"ftbchunks:allow_mob_griefing": 0b
+		"ftbchunks:allow_fake_players": 0b
+		"ftbchunks:allow_named_fake_players": [ ]
+		"ftbchunks:allow_fake_players_by_id": 1b
+		"ftbchunks:allow_pvp": 1b
+		"ftbchunks:block_edit_mode": "allies"
+		"ftbchunks:block_interact_mode": "allies"
+		"ftbchunks:entity_interact_mode": "allies"
+		"ftbchunks:nonliving_entity_attack_mode": "allies"
+		"ftbchunks:claim_visibility": "public"
+		"ftbchunks:location_mode": "allies"
+	}
+	message_history: [
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1784971863569L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"cron_\"],\"color\":\"yellow\"}" }
+		{ from: "56f1100a-1112-4217-b7b3-998ad1dbddd8", date: 1784976643491L, text: "{\"translate\":\"ftbteams.message.invited\",\"with\":[{\"text\":\"koishinium\",\"color\":\"yellow\"}],\"color\":\"green\"}" }
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1784976646424L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"koishinium\"],\"color\":\"green\"}" }
+	]
+	extra: {
+		ftbSkiesFlightQuests: {
+			43C96BD1A40CB249: {
+				totalDistance: 290740.2764147965d
+				samples: {
+					56f1100a-1112-4217-b7b3-998ad1dbddd8: {
+						x: -5884.3583984375d
+						y: 237.23699951171875d
+						z: 94.67243957519531d
+						shipId: "f492d835-386b-4fb4-9d6c-9a36dd20cdab"
+						dimension: "minecraft:overworld"
+						sampleTime: 1785004718028L
+					}
+				}
+			}
+			5D7DEBA137E15821: {
+				totalDistance: 4.1373802088081115d
+				samples: { }
+			}
+		}
+	}
+}
