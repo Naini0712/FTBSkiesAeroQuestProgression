@@ -1,5 +1,5 @@
-name: SNBT tests
-on: [push, pull_request]
+name: Quest progress tests and report
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -10,4 +10,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
+      - run: python -m scripts.report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quest-progress-report
+          path: reports/
+          if-no-files-found: error
